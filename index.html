@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Aviãozinho Feliz ✈️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cenario-infantil">
+        <div class="sol">☀️</div>
+        <div class="nuvem n1">☁️</div>
+        <div class="nuvem n2">☁️</div>
+        
+        <h1 class="titulo-cartoon">Aeroporto da Alegria <img src="https://artpoin.com/wp-content/uploads/2023/10/artpoin-mundo-bita16.png" alt="" style="height: 50px;"></h1>
+
+        <!-- Onde o Avião fica -->
+        <div class="campo-de-voo">
+            <div id="aviao" class="aviao-animado"><img src="https://artpoin.com/wp-content/uploads/2023/10/artpoin-mundo-bita16.png" alt="" style="height: 60px;  margin-bottom: 10px;"></div>
+            <div class="graminha"></div>
+        </div>
+
+        <!-- Painel de Informações Estilo Card de Jogo -->
+        <div class="painel-colorido">
+            <div class="card amanhaci">
+                <span>Voo:</span>
+                <b id="info-codigo">-</b>
+            </div>
+            <div class="card azulzinho">
+                <span>Destino:</span>
+                <b id="info-rota">-</b>
+            </div>
+            <div class="card verdinho">
+                <span>Status:</span>
+                <b id="info-status">Dormindo</b>
+            </div>
+            <div class="card laranjinha">
+                <span>Altitude:</span>
+                <b id="info-altitude">0m</b>
+            </div>
+            <div class="card roxinho">
+                <span>Hora:</span>
+                <b id="info-horario">--:--</b>
+            </div>
+        </div>
+
+        <!-- Botões Gigantes e Coloridos -->
+        <div class="botoes-fofos">
+            <button class="btn-acao btn-subir" onclick="meuVoo.decolar()">Decolar! 🚀</button>
+            <button class="btn-acao btn-descer" onclick="meuVoo.pousar()">Pousar 🛬</button>
+            <button class="btn-acao btn-ajuste" onclick="meuVoo.mudarHorario()">Mudar Hora ⏰</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+/* Importando uma fonte arredondada */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+body {
+    background-color: #e0f7fa;
+    font-family: 'Fredoka One', cursive; /* Fonte bem redondinha */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.cenario-infantil {
+    background: #87ceeb; /* Azul céu */
+    width: 90%;
+    max-width: 700px;
+    padding: 30px;
+    border-radius: 50px; /* Bordas super redondas */
+    border: 8px solid #fff;
+    box-shadow: 0 20px 0 #b3e5fc;
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+}
+
+.titulo-cartoon {
+    color: #ff4081;
+    text-shadow: 3px 3px 0 #fff;
+    font-size: 2.5em;
+}
+
+/* Decorações */
+.sol { font-size: 60px; position: absolute; top: 10px; right: 20px; }
+.nuvem { font-size: 40px; position: absolute; opacity: 0.7; }
+.n1 { top: 50px; left: 30px; }
+.n2 { top: 80px; right: 100px; }
+
+/* Campo do Avião */
+.campo-de-voo {
+    height: 180px;
+    background: #a1d9ff;
+    border-radius: 30px;
+    position: relative;
+    margin: 20px 0;
+}
+
+.graminha {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 30px;
+    background: #4caf50; /* Verde grama */
+    border-radius: 0 0 30px 30px;
+}
+
+.aviao-animado {
+    font-size: 70px;
+    position: absolute;
+    bottom: 20px;
+    left: 10%;
+    transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Efeito "pulo" */
+}
+
+/* Cards de rmação */
+.painel-colorido {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 20px;
+    min-width: 120px;
+    border-bottom: 5px solid rgba(0,0,0,0.1);
+}
+
+.amanhaci { background: #ffeb3b; color: #f57f17; } /* Amarelo */
+.azulzinho { background: #03a9f4; color: #fff;}
+.verdinho { background: #8bc34a; color: #fff; }
+.laranjinha { background: #ff9800; color: #fff; }
+.roxinho { background: #9c27b0; color: #fff; }
+
+/* Botões */
+.botoes-fofos { margin-top: 30px; display: flex; gap: 15px; justify-content: center; }
+
+.btn-acao {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: transform 0.2s;
+    box-shadow: 0 8px 0 rgba(0,0,0,0.1);
+}
+
+.btn-subir { background: #ff4081; color: white; }
+.btn-descer { background: #4caf50; color: white; }
+.btn-ajuste { background: #ffeb3b; color: #f57f17; }
+
+.btn-acao:hover { transform: scale(1.1) rotate(-3deg); }
+.btn-acao:active { transform: translateY(5px); box-shadow: 0 2px 0 rgba(0,0,0,0.1); }
