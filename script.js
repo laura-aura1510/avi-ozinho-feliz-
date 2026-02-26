@@ -24,7 +24,7 @@ class Voo {
         if (this.status === "Em voo") {
             aviaoElemento.style.bottom = "120px";
             aviaoElemento.style.left = "70%";
-            statusTexto.style.color = "#4ecca3"; // Verde neon
+            statusTexto.style.color = "#6f71fa"; // Verde neon
         } else {
             aviaoElemento.style.bottom = "10px";
             aviaoElemento.style.left = "10%";
